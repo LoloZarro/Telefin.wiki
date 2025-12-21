@@ -22,13 +22,14 @@ Telefin can be installed by adding its plugin repository to Jellyfin.
      https://raw.githubusercontent.com/LoloZarro/Telefin/refs/heads/main/manifest.json
      ```
 6. Save the repository
+7. Restart Jellyfin
 
 ### Install the Plugin
 
 1. Go to the **Catalog** tab in the Plugins section
 2. Locate **Telefin**
 3. Click **Install**
-4. Restart the Jellyfin server when prompted
+4. Restart Jellyfin
 
 ### Enable the Plugin
 
