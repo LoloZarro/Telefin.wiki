@@ -1,6 +1,6 @@
 <h1 align="center">Telefin</h1>
 <p align="center">
-  <img width="1536" height="1024" alt="GithubBannerTelefin" src="https://github.com/user-attachments/assets/6238e069-c406-4bee-8175-75fd1708e314" />
+  <img width="512" height="341" alt="GithubBannerTelefin" src="https://github.com/user-attachments/assets/6238e069-c406-4bee-8175-75fd1708e314" />
 </p>
 
 ## About
