@@ -16,7 +16,6 @@ Telefin can be installed by adding its plugin repository to Jellyfin.
 5. Enter the following values:
    * **Repository Name:** `Telefin`
    * **Repository URL:**
-
      ```
      https://raw.githubusercontent.com/LoloZarro/Telefin/refs/heads/main/manifest.json
      ```
