@@ -281,12 +281,6 @@ Used in:
 | `{maxActiveSessions}` | Max allowed sessions |
 | `{syncPlayAccess}`    | SyncPlay permissions |
 
-### Misc
-
-| Placeholder    | Meaning        |
-| -------------- | -------------- |
-| `{rowVersion}` | Version number |
-
 ---
 
 # **Notes for Writing Templates**
