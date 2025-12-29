@@ -18,20 +18,26 @@ Used in:
 
 ### **Available placeholders**
 
-| Placeholder       | Meaning                                       |
-| ----------------- | --------------------------------------------- |
-| `{username}`      | Name of the user watching                     |
-| `{deviceName}`    | Device being used                             |
-| `{playMethod}`    | Playback method (DirectPlay, Transcode, etc.) |
-| `{itemTitle}`     | Title of the item (movie/episode/etc.)        |
-| `{itemYear}`      | Year of release                               |
-| `{mediaType}`     | Media type (Movie, Episode, etc.)             |
-| `{itemOverview}`  | Description / overview                        |
-| `{itemGenres}`    | Genres                                        |
-| `{itemDuration}`  | Duration in human-readable form               |
-| `{seriesTitle}`   | Series name (for episodes/seasons)            |
-| `{seasonNumber}`  | Season number (episodes/seasons)              |
-| `{episodeNumber}` | Episode number (episodes)                     |
+| Placeholder         | Meaning                                                            |
+| ------------------- | ------------------------------------------------------------------ |
+| `{username}`        | Name of the user watching                                          |
+| `{deviceName}`      | Device being used                                                  |
+| `{playMethod}`      | Playback method (DirectPlay, Transcode, etc.)                      |
+| `{itemTitle}`       | Title of the item (movie/episode/etc.)                             |
+| `{itemYear}`        | Year of release                                                    |
+| `{itemOverview}`    | Description / overview                                             |
+| `{itemGenres}`      | Genres                                                             |
+| `{itemDuration}`    | Duration in human-readable form                                    |
+| `{seriesTitle}`     | Series name (for episodes/seasons)                                 |
+| `{seasonNumber}`    | Season number (episodes/seasons)                                   |
+| `{episodeNumber}`   | Episode number (episodes)                                          |
+| `{imdbLink}`        | Link to the IMDB page                                              |
+| `{tvdbLink}`        | Link to the TVDB page                                              |
+| `{tmdbLink}`        | Link to the TMDB page                                              |
+| `{communityRating}` | Community rating (star-rating 1-10)                                |
+| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100)                              |
+| `{ageRating}`       | Suggested age rating (TV Parental Guidelines or MPA)               |
+| `{studios}`         | Production studios associated with the item (comma-separated list) |
 
 ---
 
@@ -151,7 +157,6 @@ Used in:
 | `{errorMessage}`     | Error message                 |
 | `{itemTitle}`        | Item name                     |
 | `{itemYear}`         | Year                          |
-| `{mediaType}`        | Media type                    |
 | `{itemOverview}`     | Description                   |
 | `{itemGenres}`       | Genres                        |
 | `{itemDuration}`     | Duration                      |
