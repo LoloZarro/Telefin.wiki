@@ -35,7 +35,7 @@ Used in:
 | `{tvdbLink}`        | Link to the TVDB page                                              |
 | `{tmdbLink}`        | Link to the TMDB page                                              |
 | `{communityRating}` | Community rating (star-rating 1-10)                                |
-| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100)                              |
+| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100 - only movies)                |
 | `{ageRating}`       | Suggested age rating (TV Parental Guidelines or MPA)               |
 | `{studios}`         | Production studios associated with the item (comma-separated list) |
 
@@ -66,7 +66,7 @@ Used in:
 | `{tvdbLink}`        | Link to the TVDB page                                              |
 | `{tmdbLink}`        | Link to the TMDB page                                              |
 | `{communityRating}` | Community rating (star-rating 1-10)                                |
-| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100)                              |
+| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100 - only movies)                |
 | `{ageRating}`       | Suggested age rating (TV Parental Guidelines or MPA)               |
 | `{studios}`         | Production studios associated with the item (comma-separated list) |
 
