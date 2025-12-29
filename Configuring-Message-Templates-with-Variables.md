@@ -23,13 +23,13 @@ Used in:
 | `{username}`        | Name of the user watching                                          |
 | `{deviceName}`      | Device being used                                                  |
 | `{playMethod}`      | Playback method (DirectPlay, Transcode, etc.)                      |
-| `{itemTitle}`       | Title of the item (movie/episode/etc.)                             |
+| `{itemTitle}`       | Title of the item (name of movie/episode/etc.)                     |
 | `{itemYear}`        | Year of release                                                    |
 | `{itemOverview}`    | Description / overview                                             |
 | `{itemGenres}`      | Genres                                                             |
 | `{itemDuration}`    | Duration in human-readable form                                    |
-| `{seriesTitle}`     | Series name (for episodes/seasons)                                 |
-| `{seasonNumber}`    | Season number (episodes/seasons)                                   |
+| `{seriesTitle}`     | Series name (series/seasons/episodes)                              |
+| `{seasonNumber}`    | Season number (seasons/episodes)                                   |
 | `{episodeNumber}`   | Episode number (episodes)                                          |
 | `{imdbLink}`        | Link to the IMDB page                                              |
 | `{tvdbLink}`        | Link to the TVDB page                                              |
@@ -57,11 +57,11 @@ Used in:
 | `{itemOverview}`    | Description / overview                                             |
 | `{itemGenres}`      | Genres                                                             |
 | `{itemDuration}`    | Duration                                                           |
-| `{seriesTitle}`     | Series title (for seasons/episodes)                                |
-| `{seasonNumber}`    | Season number                                                      |
-| `{episodeNumber}`   | Episode number                                                     |
-| `{seasonAmount}`    | Amount of season belonging to the item (for series/seasons)        |
-| `{episodeAmount}`   | Amount of episodes belonging to the item (for series/seasons)      |
+| `{seriesTitle}`     | Series name (series/seasons/episodes)                              |
+| `{seasonNumber}`    | Season number (seasons/episodes)                                   |
+| `{episodeNumber}`   | Episode number (episodes)                                          |
+| `{seasonAmount}`    | Amount of season belonging to the item (series)                    |
+| `{episodeAmount}`   | Amount of episodes belonging to the item (series/seasons)          |
 | `{imdbLink}`        | Link to the IMDB page                                              |
 | `{tvdbLink}`        | Link to the TVDB page                                              |
 | `{tmdbLink}`        | Link to the TMDB page                                              |
