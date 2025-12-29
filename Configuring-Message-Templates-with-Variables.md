@@ -44,17 +44,25 @@ Used in:
 
 ### **Available placeholders**
 
-| Placeholder       | Meaning                                   |
-| ----------------- | ----------------------------------------- |
-| `{itemTitle}`     | Title of the item                         |
-| `{itemYear}`      | Year of release                           |
-| `{mediaType}`     | Media type (Movie, Series, Episode, etc.) |
-| `{itemOverview}`  | Description / overview                    |
-| `{itemGenres}`    | Genres                                    |
-| `{itemDuration}`  | Duration                                  |
-| `{seriesTitle}`   | Series title (for seasons/episodes)       |
-| `{seasonNumber}`  | Season number                             |
-| `{episodeNumber}` | Episode number                            |
+| Placeholder         | Meaning                                                            |
+| ------------------- | ------------------------------------------------------------------ |
+| `{itemTitle}`       | Title of the item                                                  | 
+| `{itemYear}`        | Year of release                                                    |
+| `{itemOverview}`    | Description / overview                                             |
+| `{itemGenres}`      | Genres                                                             |
+| `{itemDuration}`    | Duration                                                           |
+| `{seriesTitle}`     | Series title (for seasons/episodes)                                |
+| `{seasonNumber}`    | Season number                                                      |
+| `{episodeNumber}`   | Episode number                                                     |
+| `{seasonAmount}`    | Amount of season belonging to the item (for series/seasons)        |
+| `{episodeAmount}`   | Amount of episodes belonging to the item (for series/seasons)      |
+| `{imdbLink}`        | Link to the IMDB page                                              |
+| `{tvdbLink}`        | Link to the TVDB page                                              |
+| `{tmdbLink}`        | Link to the TMDB page                                              |
+| `{communityRating}` | Community rating (star-rating 1-10)                                |
+| `{criticRating}`    | Critic rating (Rotten Tomatoes 1-100)                              |
+| `{ageRating}`       | Suggested age rating (TV Parental Guidelines or MPA)               |
+| `{studios}`         | Production studios associated with the item (comma-separated list) |
 
 ---
 
