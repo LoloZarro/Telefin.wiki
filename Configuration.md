@@ -47,3 +47,7 @@ If enabled, notifications will be sent without triggering notifications sound on
 #### Ignore this user's own activity
 
 If enabled, the user will not receive the confiured notifications if he is the reason it was triggered.
+
+### Notification Events
+
+This is where you can configure the messages for each event. The messages support HTML formatting and event specific variables, which can be found [here](https://github.com/LoloZarro/Telefin/wiki/Message-Variables).
