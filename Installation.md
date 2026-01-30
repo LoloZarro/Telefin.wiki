@@ -3,11 +3,11 @@
 Telefin can be installed by adding its plugin repository to Jellyfin.
 
 > [!NOTE]
-> The required minimum Jellyfin server version is 10.11.5!
+> The required minimum Jellyfin server version is 10.11.0!
 
 ### Prerequisites
 
-* A running Jellyfin server (min. version: 10.11.5)
+* A running Jellyfin server (min. version: 10.11.0)
 * Administrative access to the Jellyfin dashboard
 
 ### Add Plugin Repository
