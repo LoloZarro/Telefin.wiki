@@ -42,3 +42,7 @@ Telefin can be installed by adding its plugin repository to Jellyfin.
 
 Updates are handled through the Jellyfin plugin catalog.
 When a new version is published, Jellyfin will indicate that an update is available.
+
+### Configuration
+
+Please refer to the dedicated [wiki page](https://github.com/LoloZarro/Telefin/wiki/Configuration) for configuration.
