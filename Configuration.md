@@ -62,3 +62,6 @@ A full list of available variables can be found here:
 https://github.com/LoloZarro/Telefin/wiki/Message-Variables
 
 Disabling an event will disable all sub events as well.
+
+> [!NOTE]
+> Events for newly items added or deleted will be queued and processed by scheduled tasks!
