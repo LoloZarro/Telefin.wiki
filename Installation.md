@@ -1,5 +1,3 @@
-## Installation Guide
-
 Telefin can be installed by adding its plugin repository to Jellyfin.
 
 > [!NOTE]
