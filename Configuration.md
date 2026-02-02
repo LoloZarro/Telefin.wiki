@@ -1,5 +1,3 @@
-# Configuration Guide
-
 All configurable options include a short description directly in the configuration UI.
 
 ## Server URL
