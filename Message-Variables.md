@@ -43,6 +43,10 @@ Used in:
 
 # **Library Notifications**
 
+> [!NOTE]
+> Notifications for below events will be queued and processed by scheduled tasks! 
+> You can fin them in the Jellyfin menu under "Scheduled Tasks".
+
 Used in:
 
 * **Item Added**
