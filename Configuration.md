@@ -63,5 +63,9 @@ https://github.com/LoloZarro/Telefin/wiki/Message-Variables
 
 Disabling an event will disable all sub events as well.
 
-> [!NOTE]
-> Events for newly items added or deleted will be queued and processed by scheduled tasks!
+#### Notifications for added and deleted items
+
+Please note, that events for newly items added or deleted will be queued and processed periodically (default: 60 seconds) by scheduled tasks! You can find the tasks in the Jellyfin menu "Scheduled Tasks" under "Telefin", where you can also configure the desired triggers.
+
+<img width="821" height="205" alt="Scheduled Tasks" src="https://github.com/user-attachments/assets/0c064f30-8cd9-4ea9-8565-aeb96ad24259" />
+
