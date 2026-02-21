@@ -1,6 +1,8 @@
 All configurable options include a short description directly in the configuration UI.
 
-## Server URL
+## General
+
+### Server URL
 
 Media notifications (such as **Item Added**) include media images by default.  
 To fetch these images, **Telefin** requires the Jellyfin server URL.
@@ -10,6 +12,25 @@ You may use either:
 - an external/public URL.
 
 If no URL scheme is provided, `http` will be used by default.
+
+### Metadata wait multiplier
+
+This value will configure the number of runs (scheduled task: "Added items notifier") Telefin will wait for metadata to become available, before dropping the items from the queue. When an item is added to the library, Jellyfin will usually start populating the metadata. The time it takes for this process can vary for various reason from server to server.
+
+Telefin will not process added items unless metadata is present, as the configurable placeholders depend on it. Using this value and the interval of the scheduled task, users can configure the total time before items from the queue are dropped.
+
+The minimal value is 1, while the maximal value is 100.
+
+> [!NOTE]
+> Telefin groups items that belong together to reduce the number of notifications, e.g. a season with 10 episodes will produce 1 Notification for the season. If the server fails to populate metadata for the season all items belonging to it will be dropped as well.
+
+### Playback start debounce (milliseconds)
+
+This value configures the timespan where Telefin will only notify the first time about playback for the same item on a per-user basis. 
+
+Jellyfin will emit multiple events for various reason (example: playback error on first try) in rapid succession. Depending on server configuration this can happen constantly or only rarely. 
+
+The minimal value is 0, meaning disabled, while the maximal value is 60'000 (60s).
 
 ## Per-user Configuration
 
