@@ -32,6 +32,15 @@ Jellyfin will emit multiple events for various reason (example: playback error o
 
 The minimal value is 0, meaning disabled, while the maximal value is 60'000 (60s).
 
+### Suppress notifications for moved media
+
+When media is moved between folders Jellyfin will emit a deleted and added event for it, which will then cause Telefin to send out notifications if configured. Jellyfin does not have a native 'moved item' event and does not offer a way to configure this behaviour.
+
+If this option is enabled, Telefin will try to detect library moves and supress the notifications for those items. The detection is based on heuristics, which is inacurate by nature and can cause false-positives as well as false-negatives.
+
+> [!WARNING]
+>In order for the detection to work, Telefin has to hold all received added/deleted items in memory until no new events are received and all items in the queue have their metadata populated. This will most likely increase the time until notifications are sent out. If there server is slow to populate metadata, it's probably also best to increase the interval of the 'Library changed notifier' task or the 'Metadata wait multiplier', else items could be dropped from the queue will metadata is still populating and mess up detection.
+
 ## Per-user Configuration
 
 This section allows you to configure the bot on a per-user basis.
