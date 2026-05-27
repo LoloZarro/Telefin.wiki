@@ -43,7 +43,7 @@ If this option is enabled, Telefin will try to detect library moves and supress 
 
 ### Mintenance Messages
 
-This is where you can define custom messages, which can be sent out by using the according Tasks (Dashboard → Scheduled Tasks → Telefin) to notify users about planned maintenance. The tasks will send the according notification to all configured chats of each user that is enabled.
+This is where you can define custom messages, which can be sent out by using the according Tasks _(Dashboard → Scheduled Tasks → Telefin)_ to notify users about planned maintenance. The tasks will send the according notification to all configured chats of each user that is enabled.
 
 ## Per-user Configuration
 
