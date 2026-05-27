@@ -41,6 +41,10 @@ If this option is enabled, Telefin will try to detect library moves and supress 
 > [!WARNING]
 >In order for the detection to work, Telefin has to hold all received added/deleted items in memory until no new events are received and all items in the queue have their metadata populated. This will most likely increase the time until notifications are sent out. If there server is slow to populate metadata, it's probably also best to increase the interval of the 'Library changed notifier' task or the 'Metadata wait multiplier', else items could be dropped from the queue will metadata is still populating and mess up detection.
 
+### Mintenance Messages
+
+This is where you can define custom messages, which can be sent out by using the according Tasks (Dashboard → Scheduled Tasks → Telefin) to notify users about planned maintenance. The tasks will send the according notification to all configured chats of each user that is enabled.
+
 ## Per-user Configuration
 
 This section allows you to configure the bot on a per-user basis.
