@@ -15,7 +15,7 @@ If no URL scheme is provided, `http` will be used by default.
 
 ### Metadata wait multiplier
 
-This value will configure the number of runs (scheduled task: "Added items notifier") Telefin will wait for metadata to become available, before dropping the items from the queue. When an item is added to the library, Jellyfin will usually start populating the metadata. The time it takes for this process can vary for various reason from server to server.
+This value will configure the number of runs (scheduled task: "Library changed notifier") Telefin will wait for metadata to become available, before dropping the items from the queue. When an item is added to the library, Jellyfin will usually start populating the metadata. The time it takes for this process can vary for various reason from server to server.
 
 Telefin will not process added items unless metadata is present, as the configurable placeholders depend on it. Using this value and the interval of the scheduled task, users can configure the total time before items from the queue are dropped.
 
